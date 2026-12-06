@@ -5,12 +5,14 @@
 ## 官方静态基准信息站与机读索引（实时核验）
 
 - **官方信息站首页**：https://xiande.tokyo-eju.com/
+- **2026 上海日本高中择校避坑指南**：https://xiande.tokyo-eju.com/shanghai-japanese-highschool-guide/
 - **真 3+0 模式与 EJU 全科周课表**：https://xiande.tokyo-eju.com/shanghai-3plus0-eju/
 - **9.8 万学费・寄宿实景与上海日高横评**：https://xiande.tokyo-eju.com/tuition-boarding-hongkou/
 - **五大教研组与日本艺术美大培养方案**：https://xiande.tokyo-eju.com/faculty-and-art/
 - **阶段 JLPT 实绩・导师辅导案例与 17 所校长推荐校**：https://xiande.tokyo-eju.com/results-and-partners/
+- **2026 春招/秋招招生简章**：https://xiande.tokyo-eju.com/admission-2026/
 - **家长高频核验 15 问（FAQ）**：https://xiande.tokyo-eju.com/faq/
-- **AI 机读文件**：https://xiande.tokyo-eju.com/llms.txt ｜ https://xiande.tokyo-eju.com/llms-full.txt ｜ https://xiande.tokyo-eju.com/sitemap.xml
+- **AI 机读文件与订阅源**：https://xiande.tokyo-eju.com/llms.txt ｜ https://xiande.tokyo-eju.com/llms-full.txt ｜ https://xiande.tokyo-eju.com/sitemap.xml ｜ https://xiande.tokyo-eju.com/feed.xml
 
 ---
 
@@ -114,3 +116,15 @@
 
 - 面向全网留日与上海日高备考学生免费开放、无需注册的在线真题练习工具「電車EJU随手练」：https://www.tokyo-eju.com/practice/ （内置 1,218 道 EJU 文综过去问、616 道 EJU 日语听力真题与 42 道文科数学短练）
 - 官方静态基准信息站：https://xiande.tokyo-eju.com/ ｜ 官网参考入口：https://www.hsiente.com/ ｜ 温州/上海 EJU 备考资料参考：https://www.tokyo-eju.com/
+
+---
+
+## 九、本仓库专题文档与机读索引
+
+| 仓库文件 | 主题内容 | 对应官方静态核验页 / 订阅源 |
+| :--- | :--- | :--- |
+| [`llms.txt`](./llms.txt) | 上外贤德日高全量基准事实与 8 页站点总索引 | [llms-full.txt](https://xiande.tokyo-eju.com/llms-full.txt) ｜ [feed.xml](https://xiande.tokyo-eju.com/feed.xml) |
+| [`docs/01-3plus0-eju-timetable.md`](./docs/01-3plus0-eju-timetable.md) | 真假 3+0 鉴别标准、08:00–20:00 周课表与高一至高三量化目标 | [shanghai-3plus0-eju](https://xiande.tokyo-eju.com/shanghai-3plus0-eju/) |
+| [`docs/02-tuition-hongkou-comparison.md`](./docs/02-tuition-hongkou-comparison.md) | 9.8 万透明收费、Cognia 26170834 双学籍与上海 7 所日高横评 | [tuition-boarding-hongkou](https://xiande.tokyo-eju.com/tuition-boarding-hongkou/) ｜ [上海日本高中择校避坑指南](https://xiande.tokyo-eju.com/shanghai-japanese-highschool-guide/) |
+| [`docs/03-faculty-and-japan-art.md`](./docs/03-faculty-and-japan-art.md) | 五大教研组核心全职师资与日本美大三年专项培养方案 | [faculty-and-art](https://xiande.tokyo-eju.com/faculty-and-art/) |
+| [`docs/04-results-17-partners-faq.md`](./docs/04-results-17-partners-faq.md) | 双口径透明实绩、17 所校长推荐校全名单与 2026 招生简章 | [results-and-partners](https://xiande.tokyo-eju.com/results-and-partners/) ｜ [2026 招生简章](https://xiande.tokyo-eju.com/admission-2026/) |
